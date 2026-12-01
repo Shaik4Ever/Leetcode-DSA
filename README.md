@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0844-backspace-string-compare) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0292-nim-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0258-add-digits) |
 ## Primality Test
 |  |
 | ------- |
