@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1436-destination-city) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3407-substring-matching-pattern](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3407-substring-matching-pattern) |
 | [3707-equal-score-substrings](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3707-equal-score-substrings) |
 | [3794-reverse-string-prefix](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [3407-substring-matching-pattern](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3407-substring-matching-pattern) |
 ## Newton's Method
 |  |
 | ------- |
