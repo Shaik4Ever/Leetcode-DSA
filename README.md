@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3866-first-unique-even-element](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3866-first-unique-even-element) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Binary Search
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3597-partition-string](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3597-partition-string) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3731-find-missing-elements) |
+| [3866-first-unique-even-element](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3866-first-unique-even-element) |
 ## Quicksort
 |  |
 | ------- |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0561-array-partition](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0561-array-partition) |
 | [0819-most-common-word](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0819-most-common-word) |
+| [3866-first-unique-even-element](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3866-first-unique-even-element) |
 ## Pigeonhole Principle
 |  |
 | ------- |
