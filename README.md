@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1422-maximum-score-after-splitting-a-string](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1436-destination-city](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1436-destination-city) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3407-substring-matching-pattern](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3407-substring-matching-pattern) |
@@ -354,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0561-array-partition](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0561-array-partition) |
 | [0819-most-common-word](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0819-most-common-word) |
+| [1704-determine-if-string-halves-are-alike](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1704-determine-if-string-halves-are-alike) |
 | [3866-first-unique-even-element](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3866-first-unique-even-element) |
 ## Pigeonhole Principle
 |  |
