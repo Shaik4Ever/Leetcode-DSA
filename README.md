@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1704-determine-if-string-halves-are-alike](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2418-sort-the-people](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2418-sort-the-people) |
 | [3407-substring-matching-pattern](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3407-substring-matching-pattern) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3597-partition-string](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3597-partition-string) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2295-replace-elements-in-an-array) |
+| [2418-sort-the-people](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2418-sort-the-people) |
 | [2460-apply-operations-to-an-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2460-apply-operations-to-an-array) |
 | [2465-number-of-distinct-averages](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2465-number-of-distinct-averages) |
 | [2562-find-the-array-concatenation-value](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2562-find-the-array-concatenation-value) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2418-sort-the-people](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2418-sort-the-people) |
 | [2465-number-of-distinct-averages](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2465-number-of-distinct-averages) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2733-neither-minimum-nor-maximum) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -255,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1346-check-if-n-and-its-double-exist](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1436-destination-city](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1436-destination-city) |
 | [2295-replace-elements-in-an-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2295-replace-elements-in-an-array) |
+| [2418-sort-the-people](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2418-sort-the-people) |
 | [2465-number-of-distinct-averages](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2465-number-of-distinct-averages) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
