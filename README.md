@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0682-baseball-game) |
 | [0697-degree-of-an-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0704-binary-search) |
+| [0706-design-hashmap](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0706-design-hashmap) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0819-most-common-word](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0821-shortest-distance-to-a-character) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0575-distribute-candies) |
 | [0697-degree-of-an-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0697-degree-of-an-array) |
+| [0706-design-hashmap](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0706-design-hashmap) |
 | [0819-most-common-word](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0819-most-common-word) |
 | [0888-fair-candy-swap](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0888-fair-candy-swap) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0961-n-repeated-element-in-size-2n-array) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0237-delete-node-in-a-linked-list) |
+| [0706-design-hashmap](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0706-design-hashmap) |
 ## String Matching
 |  |
 | ------- |
@@ -428,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0187-repeated-dna-sequences) |
+| [0706-design-hashmap](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0706-design-hashmap) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -461,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
+| [0706-design-hashmap](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0706-design-hashmap) |
 ## Randomized
 |  |
 | ------- |
