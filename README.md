@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0179-largest-number) |
+| [0217-contains-duplicate](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0435-non-overlapping-intervals) |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0187-repeated-dna-sequences) |
+| [0217-contains-duplicate](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [0424-longest-repeating-character-replacement](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0424-longest-repeating-character-replacement) |
