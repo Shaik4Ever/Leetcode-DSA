@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2418-sort-the-people](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2418-sort-the-people) |
 | [3407-substring-matching-pattern](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3407-substring-matching-pattern) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3597-partition-string](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3597-partition-string) |
 | [3707-equal-score-substrings](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3707-equal-score-substrings) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2418-sort-the-people) |
 | [2465-number-of-distinct-averages](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2465-number-of-distinct-averages) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3597-partition-string](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3597-partition-string) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -423,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/0819-most-common-word) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/1704-determine-if-string-halves-are-alike) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3866-first-unique-even-element](https://github.com/Shaik4Ever/Leetcode-DSA/tree/master/3866-first-unique-even-element) |
 ## Pigeonhole Principle
